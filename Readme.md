@@ -2,6 +2,8 @@
 
 2. [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/submissions/2163249194/)
 
+3. [BackSpace String Compare](https://leetcode.com/problems/backspace-string-compare/)
+
 
 
                          STACK
@@ -17,6 +19,7 @@ This ensures a strict order: last in → first out.
 Real-world examples of LIFO:
 Stack of plates – The last plate placed on top is the first one you pick up.
 Stack of books – Books are added and removed from the top, so the last book placed is the first one taken.
+
                         Terminologies of Stack
 Top: The position of the most recently inserted element. Insertions (push) and deletions (pop) are always performed at the top.
 Size: Refers to the current number of elements present in the stack.
@@ -49,7 +52,7 @@ pop() to remove an element from the stack.
 top() Returns the top element of the stack.
 isEmpty() returns true if stack is empty else false.
 size() returns the size of the stack.
-Refer to this article to know more about Operations on Stack.
+
 
 Stack Operations Visualizer
 
@@ -61,27 +64,29 @@ Implementation of Stack using Array
 Implementation of Stack using Linked List
 Implementation of Stack using Deque
 
-                         QUEUE
+                                            QUEUE
 
 Queue is a linear data structure that follows FIFO (First In First Out) Principle, so the first element inserted is the first to be popped out.
 
 It is an ordered list in which insertions are done at one end which is known as the rear and deletions are done from the other end known as the front.
 A good example of a queue is any queue of consumers for a resource where the consumer that came first is served first. 
 The difference between stack and queue is in removing an element. In a stack we remove the item that is most recently added while in a queue, we remove the item that is least recently added.
+
 FIFO Principle in Queue:
 
 FIFO Principle states that the first element added to the Queue will be the first one to be removed or processed. So, Queue is like a line of people waiting to purchase tickets, where the first person in line is the first person served. (i.e. First Come First Serve).
 
 Dequeue-Operation-in-Queue-1
+
 Basic Terminologies of Queue
 Front: Position of the entry in a queue ready to be served, that is, the first entry that will be removed from the queue, is called the front of the queue. It is also referred as the head of the queue.
 Rear: Position of the last entry in the queue, that is, the one most recently added, is called the rear of the queue. It is also referred as the tail of the queue.
 Size: Size refers to the current number of elements in the queue.
 Capacity: Capacity refers to the maximum number of elements the queue can hold.
+
 Types of Queues
 Queue data structure can be classified into 3 types:
 
-Types-of-Queue
 1. Simple Queue
 A simple queue follows the FIFO (First In, First Out) principle.
 
