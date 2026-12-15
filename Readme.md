@@ -2,7 +2,7 @@
 
 2. [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/submissions/2163249194/)
 
-3. [BackSpace String Compare](https://leetcode.com/problems/backspace-string-compare/)
+3. [BackSpace String Compare](https://leetcode.com/problems/backspace-string-compare/submissions/2217393656/)
 
 
 
