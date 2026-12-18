@@ -4,7 +4,9 @@
 
 3. [BackSpace String Compare](https://leetcode.com/problems/backspace-string-compare/submissions/2217393656/)
 
+4. [Make The String Great](https://leetcode.com/problems/make-the-string-great/submissions/2219623953/)
 
+5. [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/submissions/2219631665/)
 
                          STACK
 
